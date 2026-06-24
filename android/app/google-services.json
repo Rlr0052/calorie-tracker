@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "13573791495",
+    "project_id": "calorie-tracker-8e44c",
+    "storage_bucket": "calorie-tracker-8e44c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13573791495:android:d92e60e441e329058aafa2",
+        "android_client_info": {
+          "package_name": "com.example.calorie_tracker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "13573791495-6m51vi5vrlc7a1041nsgeakr7c5l8sqj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.calorie_tracker",
+            "certificate_hash": "a295b6535f7fd42f41315522f8e53009a9fa84c5"
+          }
+        },
+        {
+          "client_id": "13573791495-cjbb9649l9g2khavngnt5975e3hehdp8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBQY2Mqo6LveiQt1VFb6QoDFl6UrlVRf50"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "13573791495-cjbb9649l9g2khavngnt5975e3hehdp8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "13573791495-7lssgh67l10dmh7ja82cq6bvfr1jeo1n.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.calorieTracker"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
